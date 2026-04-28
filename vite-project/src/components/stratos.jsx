@@ -1,5 +1,5 @@
-import Players from '../assets/Players.png';
-import Fans from '../assets/Fans.png';
+import Players from '../assets/players.png';
+import Fans from '../assets/fans.png';
 import Clubs from '../assets/clubs.png';
 function Stratos() {
 
